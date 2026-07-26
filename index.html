@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi amor 💕</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="config.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Alex+Brush&family=Allura&family=Poppins:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<!-- Control de Música -->
+    <div class="music-control">
+        <button id="musicToggle" class="music-btn">🎵</button>
+        <audio id="bgMusic" loop>
+            <source src="/audio/The Marías - Cariño.mp3" type="audio/mp3">
+        </audio>
+    </div>
+
+    <!-- Fondo de Corazones Flotantes -->
+    <div class="hearts-container"></div>
+
+    <!-- Contenedor Principal -->
+    <div class="container">
+        <!-- Encabezado -->
+        <header class="header">
+            <h1 class="main-title">Para Mi Amor</h1>
+            <p class="subtitle" id="subtitle">Agrega el nombre de tu pareja en config.js ✨</p>
+        </header>
+
+<!-- Sección de Personajes -->
+        <section class="characters-section" style="background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 20px;">
+            <div class="character-container">
+                <div class="character" id="partner">
+                    <div class="character-avatar" style="width: 140px; height: 140px; margin: 0 auto; position: relative; border-radius: 50%; padding: 4px; background: linear-gradient(45deg, #ff69b4, #ff1493); box-shadow: 0 8px 20px rgba(255, 105, 180, 0.4);">
+                        <img src="/img/nebis.jpeg" alt="Ella" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%; display: block;">
+                    </div>
+                    <h3 id="partnerName">Mi Amor 💕</h3>
+                    <p id="partnerDescription">Mi ángel hermosa</p>
+                </div>
+                
+                <div class="love-heart" style="transform: scale(1.3);">
+                    <svg viewBox="0 0 50 50" class="heart-svg">
+                        <path d="M25 45 C25 45, 5 25, 5 15 C5 10, 10 5, 15 5 C20 5, 25 10, 25 15 C25 10, 30 5, 35 5 C40 5, 45 10, 45 15 C45 25, 25 45, 25 45 Z" fill="#FF69B4"/>
+                    </svg>
+                </div>
+
+                <div class="character" id="you">
+                    <div class="character-avatar" style="width: 140px; height: 140px; margin: 0 auto; position: relative; border-radius: 50%; padding: 4px; background: linear-gradient(45deg, #4682b4, #00bfff); box-shadow: 0 8px 20px rgba(70, 130, 180, 0.4);">
+                        <img src="/img/dieguito.jpeg" alt="Yo" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%; display: block;">
+                    </div>
+                    <h3 id="yourName">Yo 💙</h3>
+                    <p id="yourDescription">Tuyo por siempre</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Interactiva -->
+        <section class="interaction-section">
+            <button id="loveButton" class="love-btn">Haz clic para una sorpresa 💝</button>
+            <div id="loveNote" class="love-note">
+                <p id="loveNoteText">Agrega tu mensaje de amor en config.js 💖</p>
+            </div>
+        </section>
+
+        <!-- Galería de Recuerdos -->
+        <section class="memory-gallery">
+            <h2>Nuestros Hermosos Recuerdos Juntos 💫</h2>
+            <div class="memories-grid">
+                <div class="memory-card" data-memory="late-night">
+                    <div class="memory-icon">🌙</div>
+                    <h3>Nuestras Miles de Charlas</h3>
+                    <p id="memoryLateNight">Creo que nuncaa voy a olvidar todas esas noches hablando contigo porqe cada conversación por pequeña que fuera, me hacía sentir muchísimo más cerca de ti entre risas, desveladas y muchoos momentos bonitos, esas miles de charlas terminaron convirtiéndose en algunos de mis recuerdos favoritos contigo🤍</p>
+                </div>
+                <div class="memory-card" data-memory="first-meeting">
+                    <div class="memory-icon">💫</div>
+                    <h3>El Día de Pre-San Valentin</h3>
+                    <p id="memoryFirstMeeting">Ese día fuimos twins al cbta y fue nuestro primer día completito que compartimos juntos y no sé si tú te diste cuenta, pero yo estaba inmensamente feliz jsjs cada momento a tu lado me parecía perfecto yy ese día se convirtió en uno de mis recuerdos favoritos contigo, te veía y solo podía pensar en lo afortunado que era de tenerte conmigo🤍</p>
+                </div>
+                <div class="memory-card" data-memory="care">
+                    <div class="memory-icon">💕</div>
+                    <h3>13/03/2026 Un Día Tan Especial💝</h3>
+                    <p id="memoryCare">El día que me dijiste que síii 💝✨ un día que jamás voy a olvidar ese día estábamos grabando el podcast para la maestra Meche jssjjsja y cuando regresamos al salón saqué el anillo que había comprado y, aunque llevaba días preparando todo lo que quería decirte, en cuanto te vi me puse tan nervioso que olvidé por completo mi speech😿 y al final si pude sacar el valor para preguntarte si querías ser mi novia… y cuando dijiste que sí, fui el niño más feliz del mundo y ese momento siempre va a tener el lugar más especial en mi corazón🤍</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Medidor de Amor -->
+        <section class="love-meter-section">
+            <h2>Cuánto Te Amo 💕</h2>
+            <div class="love-meter">
+                <div class="meter-fill"></div>
+                <span class="love-percentage">∞%</span>
+            </div>
+        </section>
+
+        <!-- Juego de Contador de Besos -->
+        <section class="game-section">
+            <h2>Besos Virtuales 💋</h2>
+            <div class="kiss-counter">
+                <span id="kissCount">0</span>
+                <button id="kissButton" class="kiss-btn">Mandar un Beso 💋</button>
+            </div>
+            <div class="kiss-effects"></div>
+        </section>
+
+        <!-- Mensaje Especial -->
+        <section class="special-message">
+            <div class="message-container">
+                <h2 id="specialMessageTitle">Para Mi Amor Más Lindo</h2>
+                <p id="specialMessage1">Llegaste a mi vida como una hermosa sorpresa, y ahora no puedo imaginar mi mundo sin ti. Tu sonrisa ilumina mis días más oscuros, tu risa es mi melodía favorita y tu amor es el regalo más grande que he recibido.</p>
+                <p id="specialMessage2">Gracias por ser tú, por quererme y por hacer que cada día se sienta como una celebración. Prometo amarte, cuidarte y hacerte sonreír cada uno de los días de nuestra vida juntos.</p>
+                <div class="signature" id="signature">Con todo mi amor, tuyo por siempre 💕</div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
